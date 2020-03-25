@@ -1,30 +1,28 @@
 Rails or Rack?
 
-Username (or email, whatever) / password
-Log in
-Log out (of current session, of all sessions)
-Change password
-Change username
-Reset password
-Invite
-Optional remember user (always per device) - between sessions via cookie, not within session
-Configurable remember duration
-Optional 2fa + reset tokens
-Optional rate limiting
-Model agnostic; e.g. User, Person, whatever
-View agnostic
-Email notification on credential change
-HMAC tokens
-Optional check password against pwned passwords
-OWASP best practices
-Optional last_seen_at
-
-Require authentication for controller actions
-
-Login bypass for integration testing
+- Username (or email, whatever) / password
+- Log in
+- Log out (of current session, of all sessions)
+- Change password
+- Change username
+- Reset password
+- Invite
+- Optional remember user (always per device) - between sessions via cookie, not within session
+- Configurable remember duration
+- Optional 2fa + reset tokens
+- Optional rate limiting
+- Model agnostic; e.g. User, Person, whatever
+- View agnostic
+- Email notification on credential change
+- HMAC tokens
+- Optional check password against pwned passwords
+- OWASP best practices
+- Optional last_seen_at
+- Require authentication for controller actions
+- Login bypass for integration testing
 
 See also:
 
-https://github.com/jeremyevans/rodauth#features-
-https://github.com/wardencommunity/warden
+- https://github.com/jeremyevans/rodauth#features-
+- https://github.com/wardencommunity/warden
 
