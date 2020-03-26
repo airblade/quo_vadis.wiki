@@ -12,6 +12,7 @@ Rails or Rack?
 - Optional 2fa + reset tokens
 - Optional rate limiting
 - Model agnostic; e.g. User, Person, whatever
+  - does QV need to know the model being used?  Ideally not, but what about knowing which request parameters to use?
 - View agnostic
 - Email notification on credential change
 - HMAC tokens
