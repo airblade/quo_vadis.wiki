@@ -23,6 +23,7 @@ Rails or Rack?
 - Optional last_seen_at
 - Require authentication for controller actions
 - Login bypass for integration testing
+- Distinguish [sessions](https://github.com/jeremyevans/rodauth/blob/b48965e089b54d1245c04b94bb52126bb57dbc36/doc/active_sessions.rdoc) from remember-tokens.
 
 See also:
 
