@@ -12,6 +12,7 @@ Rails or Rack?
 - Optional remember user (always per device) - between sessions via cookie, not within session
 - Configurable remember duration
 - Optional 2fa + reset tokens
+  - TOTP is both time-limited and one-time
 - Optional rate limiting
 - Model agnostic; e.g. User, Person, whatever
   - does QV need to know the model being used?  Ideally not, but:
