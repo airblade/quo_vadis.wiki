@@ -2,6 +2,8 @@ Rails or Rack?
 
 - Username (or email, whatever) / password
 - Log in
+  - via request/response
+  - via ajax
 - Log out (of current session, of all sessions)
 - Change password
 - Change username
