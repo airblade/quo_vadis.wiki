@@ -34,3 +34,16 @@ See also:
 - https://github.com/jeremyevans/rodauth#features-
 - https://github.com/wardencommunity/warden
 
+Examples:
+
+```ruby
+requires_authentication(:login)
+requires_authentication(:login, :2fa)
+requires_authentication(as: :person)
+```
+
+Ideally we don't need to touch any models at all.  Instead pass a model to an authenticator:
+
+```ruby
+Authenticator.authenticates?(user)
+```
